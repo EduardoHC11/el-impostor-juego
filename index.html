@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>El Impostor - Versión Futbolera</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+    <div class="container">
+
+        <h1 class="titulo">⚽ El Impostor Futbolero</h1>
+
+        <!-- SECCIÓN PARA AGREGAR JUGADORES -->
+        <div class="card">
+
+            <h2>Agregar jugadores</h2>
+
+            <div class="input-group">
+                <input id="playerName" type="text" placeholder="Escribe un nombre..." />
+                <button id="addPlayerBtn">Agregar</button>
+            </div>
+
+            <p id="playerListTitle">Jugadores agregados:</p>
+            <ul id="playerList"></ul>
+
+            <button class="start-btn" id="startGameBtn">Iniciar asignación</button>
+        </div>
+
+
+        <!-- MOSTRAR TURNO DE ASIGNACIÓN -->
+        <div id="assignmentBox" class="card hidden">
+            <h2>Turno de:</h2>
+            <h3 id="currentPlayer" class="player-name"></h3>
+
+            <button id="revealBtn" class="reveal-btn">Mostrar mi rol</button>
+
+            <p id="result" class="result"></p>
+
+            <button id="nextBtn" class="next-btn hidden">Siguiente jugador</button>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
